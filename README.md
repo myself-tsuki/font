@@ -16,6 +16,7 @@ Want to add a font? See **[CONTRIBUTING.md](CONTRIBUTING.md)**.
 | Nunito | 200–1000 | normal, italic | `wght` 200–1000 | OFL 1.1 |
 | Inter | 100–900 | normal, italic | `wght` 100–900, `opsz` 14–32 | OFL 1.1 |
 | Atkinson Hyperlegible Next | 200–800 | normal, italic | `wght` 200–800 | OFL 1.1 |
+| Bricolage Grotesque | 200–800 | normal | `wght` 200–800, `opsz` 12–96, `wdth` 75–100 | OFL 1.1 |
 
 All fonts are variable fonts (one file covers every weight) from [Google Fonts](https://github.com/google/fonts), released under the SIL Open Font License 1.1. Each folder in `fonts/` includes its `OFL.txt`.
 
@@ -36,7 +37,7 @@ All fonts are variable fonts (one file covers every weight) from [Google Fonts](
 ```
 
 Available stylesheets (`css/<slug>.css`):
-`google-sans.css`, `figtree.css`, `outfit.css`, `plus-jakarta-sans.css`, `nunito.css`, `inter.css`, `atkinson-hyperlegible-next.css`
+`google-sans.css`, `figtree.css`, `outfit.css`, `plus-jakarta-sans.css`, `nunito.css`, `inter.css`, `atkinson-hyperlegible-next.css`, `bricolage-grotesque.css`
 
 All of them at once: `https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/css/all.css`
 

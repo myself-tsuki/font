@@ -14,6 +14,14 @@
 }
 
 @font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/fonts/BricolageGrotesque/BricolageGrotesque-VariableFont_opsz%2Cwdth%2Cwght.ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
   font-family: 'Figtree';
   src: url('https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/fonts/Figtree/Figtree-VariableFont_wght.ttf') format('truetype');
   font-weight: 300 900;

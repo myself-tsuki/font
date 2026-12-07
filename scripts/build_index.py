@@ -25,6 +25,7 @@ META = {
     "Nunito": {"category": "sans-serif", "designer": "Vernon Adams, Cyreal, Jacques Le Bailly", "source": "https://fonts.google.com/specimen/Nunito"},
     "Inter": {"category": "sans-serif", "designer": "Rasmus Andersson", "source": "https://fonts.google.com/specimen/Inter"},
     "Atkinson Hyperlegible Next": {"category": "sans-serif", "designer": "Braille Institute, Applied Design Works, Elliott Scott, Megan Eiswerth, Letters From Sweden", "source": "https://fonts.google.com/specimen/Atkinson+Hyperlegible+Next"},
+    "Bricolage Grotesque": {"category": "sans-serif", "designer": "Mathieu Triay", "source": "https://fonts.google.com/specimen/Bricolage+Grotesque"},
 }
 
 # Fonts whose license does not allow re-hosting: listed, served from the official CDN.

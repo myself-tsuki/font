@@ -4,7 +4,7 @@
   "repository": "https://github.com/myself-tsuki/font",
   "cdn": "https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/",
   "allCss": "https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/css/all.css",
-  "count": 7,
+  "count": 8,
   "fonts": [
     {
       "family": "Atkinson Hyperlegible Next",
@@ -91,6 +91,90 @@
           "size": 123148,
           "url": "https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-Italic-VariableFont_wght.ttf",
           "raw": "https://raw.githubusercontent.com/myself-tsuki/font/main/fonts/AtkinsonHyperlegibleNext/AtkinsonHyperlegibleNext-Italic-VariableFont_wght.ttf"
+        }
+      ]
+    },
+    {
+      "family": "Bricolage Grotesque",
+      "slug": "bricolage-grotesque",
+      "category": "sans-serif",
+      "designer": "Mathieu Triay",
+      "source": "https://fonts.google.com/specimen/Bricolage+Grotesque",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/fonts/BricolageGrotesque/OFL.txt",
+      "hosted": true,
+      "css": "https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/css/bricolage-grotesque.css",
+      "axes": [
+        {
+          "tag": "opsz",
+          "min": 12,
+          "max": 96,
+          "default": 96
+        },
+        {
+          "tag": "wght",
+          "min": 200,
+          "max": 800,
+          "default": 800
+        },
+        {
+          "tag": "wdth",
+          "min": 75,
+          "max": 100,
+          "default": 100
+        }
+      ],
+      "weights": [
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "styles": [
+        "normal"
+      ],
+      "files": [
+        {
+          "file": "fonts/BricolageGrotesque/BricolageGrotesque-VariableFont_opsz,wdth,wght.ttf",
+          "style": "normal",
+          "variable": true,
+          "format": "truetype",
+          "version": "1.001",
+          "axes": [
+            {
+              "tag": "opsz",
+              "min": 12,
+              "max": 96,
+              "default": 96
+            },
+            {
+              "tag": "wght",
+              "min": 200,
+              "max": 800,
+              "default": 800
+            },
+            {
+              "tag": "wdth",
+              "min": 75,
+              "max": 100,
+              "default": 100
+            }
+          ],
+          "weights": [
+            200,
+            300,
+            400,
+            500,
+            600,
+            700,
+            800
+          ],
+          "size": 408496,
+          "url": "https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/fonts/BricolageGrotesque/BricolageGrotesque-VariableFont_opsz%2Cwdth%2Cwght.ttf",
+          "raw": "https://raw.githubusercontent.com/myself-tsuki/font/main/fonts/BricolageGrotesque/BricolageGrotesque-VariableFont_opsz%2Cwdth%2Cwght.ttf"
         }
       ]
     },
