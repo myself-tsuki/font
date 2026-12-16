@@ -4,7 +4,7 @@
   "repository": "https://github.com/myself-tsuki/font",
   "cdn": "https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/",
   "allCss": "https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/css/all.css",
-  "count": 8,
+  "count": 9,
   "fonts": [
     {
       "family": "Atkinson Hyperlegible Next",
@@ -175,6 +175,40 @@
           "size": 408496,
           "url": "https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/fonts/BricolageGrotesque/BricolageGrotesque-VariableFont_opsz%2Cwdth%2Cwght.ttf",
           "raw": "https://raw.githubusercontent.com/myself-tsuki/font/main/fonts/BricolageGrotesque/BricolageGrotesque-VariableFont_opsz%2Cwdth%2Cwght.ttf"
+        }
+      ]
+    },
+    {
+      "family": "DotGothic16",
+      "slug": "dotgothic16",
+      "category": "sans-serif",
+      "designer": "Fontworks Inc.",
+      "source": "https://fonts.google.com/specimen/DotGothic16",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/fonts/DotGothic16/OFL.txt",
+      "hosted": true,
+      "css": "https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/css/dotgothic16.css",
+      "axes": [],
+      "weights": [
+        400
+      ],
+      "styles": [
+        "normal"
+      ],
+      "files": [
+        {
+          "file": "fonts/DotGothic16/DotGothic16-Regular.ttf",
+          "style": "normal",
+          "variable": false,
+          "format": "truetype",
+          "version": "1.100",
+          "axes": [],
+          "weights": [
+            400
+          ],
+          "size": 2027048,
+          "url": "https://cdn.jsdelivr.net/gh/myself-tsuki/font@main/fonts/DotGothic16/DotGothic16-Regular.ttf",
+          "raw": "https://raw.githubusercontent.com/myself-tsuki/font/main/fonts/DotGothic16/DotGothic16-Regular.ttf"
         }
       ]
     },
